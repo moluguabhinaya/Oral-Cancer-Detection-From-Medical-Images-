@@ -1,0 +1,7 @@
+flask
+werkzeug
+numpy<2
+tensorflow<2.16
+matplotlib
+pillow
+h5py
